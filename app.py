@@ -1,11 +1,11 @@
-from flask import Flask, render_zapysnik
+from flask import Flask, render_template
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder="zapysnik")
 
 
 @app.route("/")
 def index():
-    return render_zapysnik("index.html")
+    return render_template("index.html")
 
 
 @app.route("/about")
