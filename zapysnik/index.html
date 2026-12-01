@@ -2,11 +2,13 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Перша лабораторна — Flask</title>
+    <title>Перша лабораторна</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <h1>Прівєтіки </h1>
-    <p>Лаб 1 муромець.</p>
-    <a href="/about">open next door «Про проєкт»</a>
+    <div class="container">
+        <h1>Лаб 1 муромець</h1>
+        <p><a href="/login">Увійти</a> | <a href="/register">Реєстрація</a></p>
+    </div>
 </body>
 </html>
