@@ -43,6 +43,10 @@ def register():
 def login():
     return render_template('login.html')
 
+@app.route('/debug-db')
+def debug_db():
+    return "Тестове з'єднання успішне!"
+
 
 if __name__ == '__main__':
     if not os.path.exists(app.config['DATABASE']):
